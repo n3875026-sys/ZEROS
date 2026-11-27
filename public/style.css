@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050807;
+    color: #eafff0;
+    font-family: sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #123322;
+}
+
+.logo {
+    color: #00ff77;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: white;
+}
+
+nav a {
+    color: #b8c9bf;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 12px;
+}
+
+nav a:hover {
+    color: #00ff77;
+}
+
+main {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.status {
+    color: #00ff77;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(55px, 12vw, 100px);
+    letter-spacing: 8px;
+}
+
+h1 span {
+    color: #00ff77;
+    text-shadow: 0 0 25px #00ff7760;
+}
+
+.description {
+    color: #91a69a;
+    line-height: 2;
+    margin: 20px 0 30px;
+}
+
+.button {
+    color: #00ff77;
+    border: 1px solid #00ff77;
+    padding: 15px 30px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #00ff77;
+    color: #050807;
+}
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+    border-top: 1px solid #123322;
+}
+
+section h2 {
+    color: #00ff77;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #91a69a;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64776b;
+    font-size: 12px;
+}
